@@ -24,8 +24,8 @@ export const school = {
     },
   ],
   social: {
-    TikTok: "https://www.tiktok.com/@suxess07",
-    Instagram: "https://www.instagram.com/everythingsuxess_/",
+    TikTok: "https://www.tiktok.com/@suxess07?_r=1&_d=f59ejb135g2m4d&sec_uid=MS4wLjABAAAA92XWJwC4hgVn4FIUz1bugtkewSXc4rYK8x8JMey0aRFbYNZqxzwsXBE_qfv5UDqp&share_author_id=7399686217320678405&sharer_language=en&source=h5_m&u_code=ecl2mh82l6fle5&timestamp=1797332356&user_id=7339617402550420486&sec_user_id=MS4wLjABAAAAHYT3pRhNIXqpyvVzVpl3yGqJ9HuuygZB0FGCQci-fnjwAWGwOLukclVTUIFNILJF&item_author_type=2&utm_source=copy&utm_campaign=client_share&utm_medium=android&share_iid=7717247198731880212&share_link_id=c42cbeab-100c-46f4-9931-c38b1d435dd6&share_app_id=1233&ugbiz_name=ACCOUNT&ug_btm=b6880%2Cb5836&social_share_type=5&share_enter_from=others_homepage&item_author_type=2&enable_checksum=1",
+    Instagram: "https://www.instagram.com/everythingsuxess_?gwpx=eWkzdXloaGUyZzh4",
     Facebook: "https://www.facebook.com/share/1PAH6osfzB/",
   },
 };
