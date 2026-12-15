@@ -25,8 +25,8 @@ export const school = {
   ],
   social: {
     TikTok: "https://www.tiktok.com/@suxess07",
-    Instagram: "https://www.instagram.com/everythingsuxess",
-    Facebook: "https://www.facebook.com/suxessschools",
+    Instagram: "https://www.instagram.com/everythingsuxess_/",
+    Facebook: "https://www.facebook.com/share/1PAH6osfzB/",
   },
 };
 
